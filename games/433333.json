@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433333,
+  "name": "Daisy la Fleur",
+  "source_url": "https://www.igdb.com/games/daisy-la-fleur",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codvgu.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Daisy la Fleur",
+      "os": null,
+      "method": "steam",
+      "launch_id": "3959230",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/3959230",
+        "Linux": "setsid steam steam://rungameid/3959230",
+        "macOS": "open steam://rungameid/3959230"
+      },
+      "notes": null,
+      "source": "gamedb",
+      "protondb_url": "https://www.protondb.com/app/3959230",
+      "protondb": null
+    }
+  ],
+  "igdb_slug": "daisy-la-fleur",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433333"
+}
