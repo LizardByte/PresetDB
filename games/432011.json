@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432011,
+  "name": "Night Lab",
+  "source_url": "https://www.igdb.com/games/night-lab",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codugx.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Night Lab",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5541730",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5541730",
+        "Linux": "setsid steam steam://rungameid/5541730",
+        "macOS": "open steam://rungameid/5541730"
+      },
+      "notes": null,
+      "source": "gamedb",
+      "protondb_url": "https://www.protondb.com/app/5541730",
+      "protondb": null
+    }
+  ],
+  "igdb_slug": "night-lab",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432011"
+}

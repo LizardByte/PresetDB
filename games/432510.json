@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432510,
+  "name": "My Gym Adventure!",
+  "source_url": "https://www.igdb.com/games/my-gym-adventure",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codttl.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "My Gym Adventure!",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4867230",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4867230",
+        "Linux": "setsid steam steam://rungameid/4867230",
+        "macOS": "open steam://rungameid/4867230"
+      },
+      "notes": null,
+      "source": "gamedb",
+      "protondb_url": "https://www.protondb.com/app/4867230",
+      "protondb": null
+    }
+  ],
+  "igdb_slug": "my-gym-adventure",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432510"
+}

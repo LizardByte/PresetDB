@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433001,
+  "name": "Fish on the Floor",
+  "source_url": "https://www.igdb.com/games/fish-on-the-floor",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coduqf.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Fish on the Floor",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5251600",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5251600",
+        "Linux": "setsid steam steam://rungameid/5251600",
+        "macOS": "open steam://rungameid/5251600"
+      },
+      "notes": null,
+      "source": "gamedb",
+      "protondb_url": "https://www.protondb.com/app/5251600",
+      "protondb": null
+    }
+  ],
+  "igdb_slug": "fish-on-the-floor",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433001"
+}
