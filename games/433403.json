@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433403,
+  "name": "One More Donut",
+  "source_url": "https://www.igdb.com/games/one-more-donut",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codvjc.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "One More Donut",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5314080",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5314080",
+        "Linux": "setsid steam steam://rungameid/5314080",
+        "macOS": "open steam://rungameid/5314080"
+      },
+      "notes": null,
+      "source": "gamedb",
+      "protondb_url": "https://www.protondb.com/app/5314080",
+      "protondb": null
+    }
+  ],
+  "igdb_slug": "one-more-donut",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433403"
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433677,
+  "name": "Gnome RTS",
+  "source_url": "https://www.igdb.com/games/gnome-rts",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codx98.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Gnome RTS",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5151050",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5151050",
+        "Linux": "setsid steam steam://rungameid/5151050",
+        "macOS": "open steam://rungameid/5151050"
+      },
+      "notes": null,
+      "source": "gamedb",
+      "protondb_url": "https://www.protondb.com/app/5151050",
+      "protondb": null
+    }
+  ],
+  "igdb_slug": "gnome-rts",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433677"
+}

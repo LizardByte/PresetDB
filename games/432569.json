@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432569,
+  "name": "Pot o' Gnomes",
+  "source_url": "https://www.igdb.com/games/pot-o-gnomes",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codu28.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Pot o' Gnomes",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4989970",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4989970",
+        "Linux": "setsid steam steam://rungameid/4989970",
+        "macOS": "open steam://rungameid/4989970"
+      },
+      "notes": null,
+      "source": "gamedb",
+      "protondb_url": "https://www.protondb.com/app/4989970",
+      "protondb": null
+    }
+  ],
+  "igdb_slug": "pot-o-gnomes",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432569"
+}

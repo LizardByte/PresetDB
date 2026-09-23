@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436431,
+  "name": "I Quit",
+  "source_url": "https://www.igdb.com/games/i-quit",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codzn0.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "I Quit",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5491470",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5491470",
+        "Linux": "setsid steam steam://rungameid/5491470",
+        "macOS": "open steam://rungameid/5491470"
+      },
+      "notes": null,
+      "source": "gamedb",
+      "protondb_url": "https://www.protondb.com/app/5491470",
+      "protondb": null
+    }
+  ],
+  "igdb_slug": "i-quit",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436431"
+}

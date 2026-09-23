@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 55322,
+  "name": "Pathologic 2",
+  "source_url": "https://www.igdb.com/games/pathologic-2",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co1ndy.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Pathologic 2",
+      "os": null,
+      "method": "steam",
+      "launch_id": "505230",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/505230",
+        "Linux": "setsid steam steam://rungameid/505230",
+        "macOS": "open steam://rungameid/505230"
+      },
+      "notes": null,
+      "source": "gamedb",
+      "protondb_url": "https://www.protondb.com/app/505230",
+      "protondb": {
+        "tier": "platinum",
+        "reports": 67
+      }
+    }
+  ],
+  "igdb_slug": "pathologic-2",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=55322"
+}

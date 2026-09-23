@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432101,
+  "name": "Hold It!",
+  "source_url": "https://www.igdb.com/games/hold-it",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codsrz.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Hold It!",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5736090",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5736090",
+        "Linux": "setsid steam steam://rungameid/5736090",
+        "macOS": "open steam://rungameid/5736090"
+      },
+      "notes": null,
+      "source": "gamedb",
+      "protondb_url": "https://www.protondb.com/app/5736090",
+      "protondb": null
+    }
+  ],
+  "igdb_slug": "hold-it",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432101"
+}

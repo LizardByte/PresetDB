@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 435726,
+  "name": "StarScoop",
+  "source_url": "https://www.igdb.com/games/starscoop",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codyrx.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "StarScoop",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5667650",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5667650",
+        "Linux": "setsid steam steam://rungameid/5667650",
+        "macOS": "open steam://rungameid/5667650"
+      },
+      "notes": null,
+      "source": "gamedb",
+      "protondb_url": "https://www.protondb.com/app/5667650",
+      "protondb": null
+    }
+  ],
+  "igdb_slug": "starscoop",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=435726"
+}
