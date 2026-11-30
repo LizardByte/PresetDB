@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432087,
+  "name": "Motherlode",
+  "source_url": "https://www.igdb.com/games/motherlode",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codspn.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Motherlode",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5244330",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5244330",
+        "Linux": "setsid steam steam://rungameid/5244330",
+        "macOS": "open steam://rungameid/5244330"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "motherlode",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432087"
+}
