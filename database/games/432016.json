@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432016,
+  "name": "Cecilia",
+  "source_url": "https://www.igdb.com/games/cecilia",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codpji.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Cecilia",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5080570",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5080570",
+        "Linux": "setsid steam steam://rungameid/5080570",
+        "macOS": "open steam://rungameid/5080570"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "cecilia",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432016"
+}
