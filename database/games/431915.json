@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 431915,
+  "name": "Oilbird",
+  "source_url": "https://www.igdb.com/games/oilbird",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codpi5.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Oilbird",
+      "os": null,
+      "method": "steam",
+      "launch_id": "2338230",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/2338230",
+        "Linux": "setsid steam steam://rungameid/2338230",
+        "macOS": "open steam://rungameid/2338230"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "oilbird",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=431915"
+}
