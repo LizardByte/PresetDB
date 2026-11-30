@@ -104,7 +104,7 @@ jobs:
       contents: read
     with:
       source_dir: gh-pages-template
-      bundle_dir: site-build
+      bundle_dir: site-bundle
       config_files: _config.yml
       site_artifact: update
       extract_archive: build.zip
