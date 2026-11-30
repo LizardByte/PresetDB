@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432083,
+  "name": "ASCII Realms",
+  "source_url": "https://www.igdb.com/games/ascii-realms",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codspd.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "ASCII Realms",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5469630",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5469630",
+        "Linux": "setsid steam steam://rungameid/5469630",
+        "macOS": "open steam://rungameid/5469630"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "ascii-realms",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432083"
+}
