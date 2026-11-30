@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 431949,
+  "name": "This Game Costs 200 Dollars",
+  "source_url": "https://www.igdb.com/games/this-game-costs-200-dollars",
+  "image_url": null,
+  "presets": [
+    {
+      "id": "steam",
+      "name": "This Game Costs 200 Dollars",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4323380",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4323380",
+        "Linux": "setsid steam steam://rungameid/4323380",
+        "macOS": "open steam://rungameid/4323380"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "this-game-costs-200-dollars",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=431949"
+}
