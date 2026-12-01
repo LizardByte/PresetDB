@@ -67,7 +67,7 @@ Game submissions resolve the submitted slug through [IGDB authenticated API](htt
 - `gh-pages-template/`: Jekyll pages and browser assets.
 - `.github/workflows/`: request validation, approval, tests, and Pages build.
 - `auto_approved_users.json`: trusted approvers and game submitters eligible for automatic queueing.
-- `.readthedocs.yaml`: pull request preview builds using the shared LizardByte Jekyll script.
+- Pull request previews are published by the Jackal build workflow.
 
 The [GameDB Steam sync workflow](.github/workflows/sync-gamedb-steam.yml) runs daily at 07:00 UTC and can also be started manually. GameDB publishes its database on `gh-pages`, so the workflow reads that branch's PC game records and Steam external IDs. It writes eligible game files directly to the PresetDB `database` branch, with one file per commit and no issue or approval queue. Commits are pushed in batches of 500, with any remaining commits pushed at the end; the importer also accepts `--batch-size` to adjust this limit. Each batch fetches the database once, and rejected pushes retry against the latest records to preserve concurrent approvals. Existing issue-backed Steam presets retain their numeric IDs, issue history, and contributor-managed launch values. GameDB changes to game metadata are synchronized; direct imports also receive Steam ID and command updates. Ambiguous Steam IDs are skipped. The job has a six-hour timeout; the next daily run skips unchanged files and continues the import.
 
@@ -77,7 +77,7 @@ For pull requests, the Pages workflow applies pending migrations in its temporar
 
 The empty `database` branch is initialized with `database/apps` and `database/games`. GitHub Pages serves the empty orphan `gh-pages` branch. Configure `GH_BOT_TOKEN`, `GH_BOT_EMAIL`, `GH_BOT_NAME`, `TWITCH_CLIENT_ID`, and `TWITCH_CLIENT_SECRET` as in the existing LizardByte database projects. `GH_BOT_TOKEN` needs issue, contents, and Actions write access to publish the database and dispatch the Pages build. The Twitch credentials resolve IGDB slugs; GameDB itself needs no credentials. The request, approval, and method labels are configured in the repository. Set the GitHub repository description to the heading description above. The `database` branch retains the `database/` directory; approved records are written there.
 
-Connect this repository to Read the Docs and enable pull request preview builds. Set `GITHUB_WORKFLOW=call-jekyll-build / Build Jekyll`, `SITE_ARTIFACT=update.zip`, and `EXTRACT_ARCHIVE=build.zip` in the Read the Docs project environment. The shared script downloads the Pages build artifact and extracts the nested site archive. See [developer setup](docs/developerSetup.md) for local commands.
+Use the command in the Jackal preview comment to serve the PR build. See [developer setup](docs/developerSetup.md) for local commands.
 
 ## Local checks
 
