@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432205,
+  "name": "Knights & Squires",
+  "source_url": "https://www.igdb.com/games/knights-and-squires",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codt0b.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Knights & Squires",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5539980",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5539980",
+        "Linux": "setsid steam steam://rungameid/5539980",
+        "macOS": "open steam://rungameid/5539980"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "knights-and-squires",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432205"
+}
