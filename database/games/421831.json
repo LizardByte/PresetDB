@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 421831,
+  "name": "Tiny RTS",
+  "source_url": "https://www.igdb.com/games/tiny-rts",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cod3kg.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Tiny RTS",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5328060",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5328060",
+        "Linux": "setsid steam steam://rungameid/5328060",
+        "macOS": "open steam://rungameid/5328060"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "tiny-rts",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=421831"
+}
