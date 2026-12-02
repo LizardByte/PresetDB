@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 422029,
+  "name": "Toss Office",
+  "source_url": "https://www.igdb.com/games/toss-office",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cod2od.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Toss Office",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5163530",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5163530",
+        "Linux": "setsid steam steam://rungameid/5163530",
+        "macOS": "open steam://rungameid/5163530"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "toss-office",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=422029"
+}
