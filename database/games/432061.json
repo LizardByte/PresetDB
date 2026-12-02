@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432061,
+  "name": "Cluckin' Crash",
+  "source_url": "https://www.igdb.com/games/cluckin-crash",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codso6.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Cluckin' Crash",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4633650",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4633650",
+        "Linux": "setsid steam steam://rungameid/4633650",
+        "macOS": "open steam://rungameid/4633650"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "cluckin-crash",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432061"
+}
