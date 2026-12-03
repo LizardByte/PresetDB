@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432496,
+  "name": "Neverwake",
+  "source_url": "https://www.igdb.com/games/neverwake",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codtn6.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Neverwake",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5448440",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5448440",
+        "Linux": "setsid steam steam://rungameid/5448440",
+        "macOS": "open steam://rungameid/5448440"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "neverwake",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432496"
+}
