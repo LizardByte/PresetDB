@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 265382,
+  "name": "Ctrl+Alt+Destroy",
+  "source_url": "https://www.igdb.com/games/ctrl-plus-alt-plus-destroy",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co71k7.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Ctrl+Alt+Destroy",
+      "os": null,
+      "method": "steam",
+      "launch_id": "2079820",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/2079820",
+        "Linux": "setsid steam steam://rungameid/2079820",
+        "macOS": "open steam://rungameid/2079820"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "ctrl-plus-alt-plus-destroy",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=265382"
+}
