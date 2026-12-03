@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432556,
+  "name": "Buy It Now!",
+  "source_url": "https://www.igdb.com/games/buy-it-now",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codu1s.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Buy It Now!",
+      "os": null,
+      "method": "steam",
+      "launch_id": "1831010",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/1831010",
+        "Linux": "setsid steam steam://rungameid/1831010",
+        "macOS": "open steam://rungameid/1831010"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "buy-it-now",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432556"
+}
