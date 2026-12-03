@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432335,
+  "name": "Shooty",
+  "source_url": "https://www.igdb.com/games/shooty",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codt8m.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Shooty",
+      "os": null,
+      "method": "steam",
+      "launch_id": "1550430",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/1550430",
+        "Linux": "setsid steam steam://rungameid/1550430",
+        "macOS": "open steam://rungameid/1550430"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "shooty",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432335"
+}
