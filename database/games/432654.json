@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432654,
+  "name": "Critter Rumble",
+  "source_url": "https://www.igdb.com/games/critter-rumble",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coduax.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Critter Rumble",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5170520",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5170520",
+        "Linux": "setsid steam steam://rungameid/5170520",
+        "macOS": "open steam://rungameid/5170520"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "critter-rumble",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432654"
+}
