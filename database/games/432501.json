@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432501,
+  "name": "I Wish You Weren't Here",
+  "source_url": "https://www.igdb.com/games/i-wish-you-werent-here",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codtoq.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "I Wish You Weren't Here",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5143480",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5143480",
+        "Linux": "setsid steam steam://rungameid/5143480",
+        "macOS": "open steam://rungameid/5143480"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "i-wish-you-werent-here",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432501"
+}
