@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 2019,
+  "name": "Starvoid",
+  "source_url": "https://www.igdb.com/games/starvoid",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co2rfc.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Starvoid",
+      "os": null,
+      "method": "steam",
+      "launch_id": "200350",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/200350",
+        "Linux": "setsid steam steam://rungameid/200350",
+        "macOS": "open steam://rungameid/200350"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "starvoid",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=2019"
+}
