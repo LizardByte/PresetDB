@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432659,
+  "name": "Lost Diver",
+  "source_url": "https://www.igdb.com/games/lost-diver",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codu72.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Lost Diver",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4040080",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4040080",
+        "Linux": "setsid steam steam://rungameid/4040080",
+        "macOS": "open steam://rungameid/4040080"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "lost-diver",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432659"
+}
