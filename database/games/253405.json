@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 253405,
+  "name": "Ocean Explorer",
+  "source_url": "https://www.igdb.com/games/ocean-explorer",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co6mjy.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Ocean Explorer",
+      "os": null,
+      "method": "steam",
+      "launch_id": "2371450",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/2371450",
+        "Linux": "setsid steam steam://rungameid/2371450",
+        "macOS": "open steam://rungameid/2371450"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "ocean-explorer",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=253405"
+}
