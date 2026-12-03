@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432680,
+  "name": "Tidy Garage",
+  "source_url": "https://www.igdb.com/games/tidy-garage",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coduaw.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Tidy Garage",
+      "os": null,
+      "method": "steam",
+      "launch_id": "3551290",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/3551290",
+        "Linux": "setsid steam steam://rungameid/3551290",
+        "macOS": "open steam://rungameid/3551290"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "tidy-garage",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432680"
+}
