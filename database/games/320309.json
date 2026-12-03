@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 320309,
+  "name": "Balanced",
+  "source_url": "https://www.igdb.com/games/balanced",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co927q.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Balanced",
+      "os": null,
+      "method": "steam",
+      "launch_id": "689760",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/689760",
+        "Linux": "setsid steam steam://rungameid/689760",
+        "macOS": "open steam://rungameid/689760"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "balanced",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=320309"
+}
