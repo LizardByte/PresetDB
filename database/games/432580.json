@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432580,
+  "name": "Captain's Wake",
+  "source_url": "https://www.igdb.com/games/captains-wake",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codu2l.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Captain's Wake",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5548360",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5548360",
+        "Linux": "setsid steam steam://rungameid/5548360",
+        "macOS": "open steam://rungameid/5548360"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "captains-wake",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432580"
+}
