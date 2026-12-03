@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432353,
+  "name": "Moove",
+  "source_url": "https://www.igdb.com/games/moove",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codt9d.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Moove",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4060580",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4060580",
+        "Linux": "setsid steam steam://rungameid/4060580",
+        "macOS": "open steam://rungameid/4060580"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "moove",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432353"
+}
