@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432197,
+  "name": "Spacewar",
+  "source_url": "https://www.igdb.com/games/spacewar--2",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codsyz.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Spacewar",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4989790",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4989790",
+        "Linux": "setsid steam steam://rungameid/4989790",
+        "macOS": "open steam://rungameid/4989790"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "spacewar--2",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432197"
+}
