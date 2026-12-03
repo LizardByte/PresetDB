@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432495,
+  "name": "Clean the City",
+  "source_url": "https://www.igdb.com/games/clean-the-city",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codtn0.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Clean the City",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4162170",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4162170",
+        "Linux": "setsid steam steam://rungameid/4162170",
+        "macOS": "open steam://rungameid/4162170"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "clean-the-city",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432495"
+}
