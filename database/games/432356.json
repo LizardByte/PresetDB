@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432356,
+  "name": "Project Gears",
+  "source_url": "https://www.igdb.com/games/project-gears",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codt9w.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Project Gears",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4806560",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4806560",
+        "Linux": "setsid steam steam://rungameid/4806560",
+        "macOS": "open steam://rungameid/4806560"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "project-gears",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432356"
+}
