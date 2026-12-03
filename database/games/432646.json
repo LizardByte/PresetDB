@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432646,
+  "name": "Share Before They Delete",
+  "source_url": "https://www.igdb.com/games/share-before-they-delete",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codu6n.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Share Before They Delete",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5479210",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5479210",
+        "Linux": "setsid steam steam://rungameid/5479210",
+        "macOS": "open steam://rungameid/5479210"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "share-before-they-delete",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432646"
+}
