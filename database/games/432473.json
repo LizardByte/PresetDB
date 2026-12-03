@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432473,
+  "name": "Droppy Dog",
+  "source_url": "https://www.igdb.com/games/droppy-dog",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codtz7.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Droppy Dog",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5052970",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5052970",
+        "Linux": "setsid steam steam://rungameid/5052970",
+        "macOS": "open steam://rungameid/5052970"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "droppy-dog",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432473"
+}
