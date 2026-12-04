@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433012,
+  "name": "Dig Up",
+  "source_url": "https://www.igdb.com/games/dig-up",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codur3.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Dig Up",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5595120",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5595120",
+        "Linux": "setsid steam steam://rungameid/5595120",
+        "macOS": "open steam://rungameid/5595120"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "dig-up",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433012"
+}
