@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432802,
+  "name": "Neostalker",
+  "source_url": "https://www.igdb.com/games/neostalker",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codufd.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Neostalker",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4826430",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4826430",
+        "Linux": "setsid steam steam://rungameid/4826430",
+        "macOS": "open steam://rungameid/4826430"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "neostalker",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432802"
+}
