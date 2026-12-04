@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432768,
+  "name": "CityGenesis",
+  "source_url": "https://www.igdb.com/games/citygenesis",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codue6.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "CityGenesis",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5021240",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5021240",
+        "Linux": "setsid steam steam://rungameid/5021240",
+        "macOS": "open steam://rungameid/5021240"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "citygenesis",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432768"
+}
