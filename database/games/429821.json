@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 429821,
+  "name": "Desktop Duck",
+  "source_url": "https://www.igdb.com/games/desktop-duck",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coduwu.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Desktop Duck",
+      "os": null,
+      "method": "steam",
+      "launch_id": "3901850",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/3901850",
+        "Linux": "setsid steam steam://rungameid/3901850",
+        "macOS": "open steam://rungameid/3901850"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "desktop-duck",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=429821"
+}
