@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432945,
+  "name": "Endless Roll",
+  "source_url": "https://www.igdb.com/games/endless-roll",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coduwg.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Endless Roll",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4566880",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4566880",
+        "Linux": "setsid steam steam://rungameid/4566880",
+        "macOS": "open steam://rungameid/4566880"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "endless-roll",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432945"
+}
