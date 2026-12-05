@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433040,
+  "name": "Candy Diggers",
+  "source_url": "https://www.igdb.com/games/candy-diggers",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codut3.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Candy Diggers",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5498750",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5498750",
+        "Linux": "setsid steam steam://rungameid/5498750",
+        "macOS": "open steam://rungameid/5498750"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "candy-diggers",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433040"
+}
