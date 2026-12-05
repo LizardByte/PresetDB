@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433039,
+  "name": "TetraCore",
+  "source_url": "https://www.igdb.com/games/tetracore",
+  "image_url": null,
+  "presets": [
+    {
+      "id": "steam",
+      "name": "TetraCore",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5190860",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5190860",
+        "Linux": "setsid steam steam://rungameid/5190860",
+        "macOS": "open steam://rungameid/5190860"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "tetracore",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433039"
+}
