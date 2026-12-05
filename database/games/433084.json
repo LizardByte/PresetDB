@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433084,
+  "name": "Goshiwon",
+  "source_url": "https://www.igdb.com/games/goshiwon",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coduym.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Goshiwon",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5406550",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5406550",
+        "Linux": "setsid steam steam://rungameid/5406550",
+        "macOS": "open steam://rungameid/5406550"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "goshiwon",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433084"
+}
