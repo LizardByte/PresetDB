@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433115,
+  "name": "Sidehand",
+  "source_url": "https://www.igdb.com/games/sidehand",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coduxq.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Sidehand",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5422000",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5422000",
+        "Linux": "setsid steam steam://rungameid/5422000",
+        "macOS": "open steam://rungameid/5422000"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "sidehand",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433115"
+}
