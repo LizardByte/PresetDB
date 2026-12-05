@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433112,
+  "name": "Emberhall",
+  "source_url": "https://www.igdb.com/games/emberhall",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coduxl.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Emberhall",
+      "os": null,
+      "method": "steam",
+      "launch_id": "3729580",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/3729580",
+        "Linux": "setsid steam steam://rungameid/3729580",
+        "macOS": "open steam://rungameid/3729580"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "emberhall",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433112"
+}
