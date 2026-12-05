@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433082,
+  "name": "Live on TV!",
+  "source_url": "https://www.igdb.com/games/live-on-tv",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codux2.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Live on TV!",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5650960",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5650960",
+        "Linux": "setsid steam steam://rungameid/5650960",
+        "macOS": "open steam://rungameid/5650960"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "live-on-tv",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433082"
+}
