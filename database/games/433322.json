@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433322,
+  "name": "HellGrid",
+  "source_url": "https://www.igdb.com/games/hellgrid",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codvev.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "HellGrid",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5665180",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5665180",
+        "Linux": "setsid steam steam://rungameid/5665180",
+        "macOS": "open steam://rungameid/5665180"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "hellgrid",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433322"
+}
