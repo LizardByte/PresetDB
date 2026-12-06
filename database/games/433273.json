@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433273,
+  "name": "Legend of Defenders",
+  "source_url": "https://www.igdb.com/games/legend-of-defenders",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codvc9.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Legend of Defenders",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4740930",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4740930",
+        "Linux": "setsid steam steam://rungameid/4740930",
+        "macOS": "open steam://rungameid/4740930"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "legend-of-defenders",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433273"
+}
