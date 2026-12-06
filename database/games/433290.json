@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433290,
+  "name": "Dropnauts",
+  "source_url": "https://www.igdb.com/games/dropnauts",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codvcw.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Dropnauts",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5533400",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5533400",
+        "Linux": "setsid steam steam://rungameid/5533400",
+        "macOS": "open steam://rungameid/5533400"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "dropnauts",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433290"
+}
