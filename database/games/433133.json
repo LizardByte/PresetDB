@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433133,
+  "name": "Mechasis",
+  "source_url": "https://www.igdb.com/games/mechasis",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codve3.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Mechasis",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5587860",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5587860",
+        "Linux": "setsid steam steam://rungameid/5587860",
+        "macOS": "open steam://rungameid/5587860"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "mechasis",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433133"
+}
