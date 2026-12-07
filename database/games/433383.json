@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433383,
+  "name": "One More Voyage",
+  "source_url": "https://www.igdb.com/games/one-more-voyage",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codvhl.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "One More Voyage",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4567600",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4567600",
+        "Linux": "setsid steam steam://rungameid/4567600",
+        "macOS": "open steam://rungameid/4567600"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "one-more-voyage",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433383"
+}
