@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 239335,
+  "name": "Shadow Island",
+  "source_url": "https://www.igdb.com/games/shadow-island",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co66wi.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Shadow Island",
+      "os": null,
+      "method": "steam",
+      "launch_id": "3989890",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/3989890",
+        "Linux": "setsid steam steam://rungameid/3989890",
+        "macOS": "open steam://rungameid/3989890"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "shadow-island",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=239335"
+}
