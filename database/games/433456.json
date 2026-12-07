@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433456,
+  "name": "Plink Lab",
+  "source_url": "https://www.igdb.com/games/plink-lab",
+  "image_url": null,
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Plink Lab",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4614970",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4614970",
+        "Linux": "setsid steam steam://rungameid/4614970",
+        "macOS": "open steam://rungameid/4614970"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "plink-lab",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433456"
+}
