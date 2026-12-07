@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 430203,
+  "name": "Dead Carrier",
+  "source_url": "https://www.igdb.com/games/dead-carrier",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codecb.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Dead Carrier",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5666220",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5666220",
+        "Linux": "setsid steam steam://rungameid/5666220",
+        "macOS": "open steam://rungameid/5666220"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "dead-carrier",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=430203"
+}
