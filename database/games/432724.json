@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432724,
+  "name": "Lucky Me",
+  "source_url": "https://www.igdb.com/games/lucky-me--1",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codud4.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Lucky Me",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5052710",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5052710",
+        "Linux": "setsid steam steam://rungameid/5052710",
+        "macOS": "open steam://rungameid/5052710"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "lucky-me--1",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432724"
+}
