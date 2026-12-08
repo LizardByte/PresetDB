@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433702,
+  "name": "Doubloon",
+  "source_url": "https://www.igdb.com/games/doubloon",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codw47.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Doubloon",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5304080",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5304080",
+        "Linux": "setsid steam steam://rungameid/5304080",
+        "macOS": "open steam://rungameid/5304080"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "doubloon",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433702"
+}
