@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433656,
+  "name": "Higher Critters",
+  "source_url": "https://www.igdb.com/games/higher-critters",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codw0t.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Higher Critters",
+      "os": null,
+      "method": "steam",
+      "launch_id": "1248120",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/1248120",
+        "Linux": "setsid steam steam://rungameid/1248120",
+        "macOS": "open steam://rungameid/1248120"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "higher-critters",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433656"
+}
