@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433709,
+  "name": "SkateFPS",
+  "source_url": "https://www.igdb.com/games/skatefps",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codw4o.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "SkateFPS",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4565900",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4565900",
+        "Linux": "setsid steam steam://rungameid/4565900",
+        "macOS": "open steam://rungameid/4565900"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "skatefps",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433709"
+}
