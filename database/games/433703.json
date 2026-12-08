@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433703,
+  "name": "My Otaku Girlfriend",
+  "source_url": "https://www.igdb.com/games/my-otaku-girlfriend",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codw4a.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "My Otaku Girlfriend",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5002300",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5002300",
+        "Linux": "setsid steam steam://rungameid/5002300",
+        "macOS": "open steam://rungameid/5002300"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "my-otaku-girlfriend",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433703"
+}
