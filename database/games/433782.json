@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433782,
+  "name": "Nine to Never",
+  "source_url": "https://www.igdb.com/games/nine-to-never",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codwac.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Nine to Never",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4481070",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4481070",
+        "Linux": "setsid steam steam://rungameid/4481070",
+        "macOS": "open steam://rungameid/4481070"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "nine-to-never",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433782"
+}
