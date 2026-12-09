@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 403816,
+  "name": "Oh My Doug!",
+  "source_url": "https://www.igdb.com/games/oh-my-doug",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coc5fh.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Oh My Doug!",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4784080",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4784080",
+        "Linux": "setsid steam steam://rungameid/4784080",
+        "macOS": "open steam://rungameid/4784080"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "oh-my-doug",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=403816"
+}
