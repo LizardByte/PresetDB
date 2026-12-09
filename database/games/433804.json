@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433804,
+  "name": "The Last Summons",
+  "source_url": "https://www.igdb.com/games/the-last-summons",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codwak.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "The Last Summons",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5514820",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5514820",
+        "Linux": "setsid steam steam://rungameid/5514820",
+        "macOS": "open steam://rungameid/5514820"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "the-last-summons",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433804"
+}
