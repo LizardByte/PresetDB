@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 433918,
+  "name": "Pass It",
+  "source_url": "https://www.igdb.com/games/pass-it",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codwfs.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Pass It",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5526240",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5526240",
+        "Linux": "setsid steam steam://rungameid/5526240",
+        "macOS": "open steam://rungameid/5526240"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "pass-it",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=433918"
+}
