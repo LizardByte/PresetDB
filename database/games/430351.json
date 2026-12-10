@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 430351,
+  "name": "Lost Wallet",
+  "source_url": "https://www.igdb.com/games/lost-wallet",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codekb.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Lost Wallet",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5644060",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5644060",
+        "Linux": "setsid steam steam://rungameid/5644060",
+        "macOS": "open steam://rungameid/5644060"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "lost-wallet",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=430351"
+}
