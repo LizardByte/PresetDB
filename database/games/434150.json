@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 434150,
+  "name": "Studio Sim",
+  "source_url": "https://www.igdb.com/games/studio-sim",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codwux.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Studio Sim",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4516210",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4516210",
+        "Linux": "setsid steam steam://rungameid/4516210",
+        "macOS": "open steam://rungameid/4516210"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "studio-sim",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=434150"
+}
