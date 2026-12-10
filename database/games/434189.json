@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 434189,
+  "name": "Dead Copies",
+  "source_url": "https://www.igdb.com/games/dead-copies",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codwz2.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Dead Copies",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5418340",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5418340",
+        "Linux": "setsid steam steam://rungameid/5418340",
+        "macOS": "open steam://rungameid/5418340"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "dead-copies",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=434189"
+}
