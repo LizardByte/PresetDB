@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 434557,
+  "name": "Find the Clover",
+  "source_url": "https://www.igdb.com/games/find-the-clover",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codxgs.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Find the Clover",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5373980",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5373980",
+        "Linux": "setsid steam steam://rungameid/5373980",
+        "macOS": "open steam://rungameid/5373980"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "find-the-clover",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=434557"
+}
