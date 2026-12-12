@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 22789,
+  "name": "Lost Order",
+  "source_url": "https://www.igdb.com/games/lost-order",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codxdg.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Lost Order",
+      "os": null,
+      "method": "steam",
+      "launch_id": "2467240",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/2467240",
+        "Linux": "setsid steam steam://rungameid/2467240",
+        "macOS": "open steam://rungameid/2467240"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "lost-order",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=22789"
+}
