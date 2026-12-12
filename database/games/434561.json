@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 434561,
+  "name": "Quiero un mate",
+  "source_url": "https://www.igdb.com/games/quiero-un-mate",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codxh3.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Quiero un mate",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5624000",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5624000",
+        "Linux": "setsid steam steam://rungameid/5624000",
+        "macOS": "open steam://rungameid/5624000"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "quiero-un-mate",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=434561"
+}
