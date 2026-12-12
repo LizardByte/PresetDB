@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 434306,
+  "name": "Rollamon",
+  "source_url": "https://www.igdb.com/games/rollamon",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codx68.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Rollamon",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5260000",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5260000",
+        "Linux": "setsid steam steam://rungameid/5260000",
+        "macOS": "open steam://rungameid/5260000"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "rollamon",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=434306"
+}
