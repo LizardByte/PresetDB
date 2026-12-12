@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 434458,
+  "name": "BioShock",
+  "source_url": "https://www.igdb.com/games/bioshock--4",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codxbg.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "BioShock",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4029400",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4029400",
+        "Linux": "setsid steam steam://rungameid/4029400",
+        "macOS": "open steam://rungameid/4029400"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "bioshock--4",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=434458"
+}
