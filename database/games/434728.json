@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 434728,
+  "name": "Pablito",
+  "source_url": "https://www.igdb.com/games/pablito",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codxpy.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Pablito",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5661700",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5661700",
+        "Linux": "setsid steam steam://rungameid/5661700",
+        "macOS": "open steam://rungameid/5661700"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "pablito",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=434728"
+}
