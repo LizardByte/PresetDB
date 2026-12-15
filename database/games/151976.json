@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 151976,
+  "name": "Questy Chess",
+  "source_url": "https://www.igdb.com/games/questy-chess",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co38xu.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Questy Chess",
+      "os": null,
+      "method": "steam",
+      "launch_id": "3562220",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/3562220",
+        "Linux": "setsid steam steam://rungameid/3562220",
+        "macOS": "open steam://rungameid/3562220"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "questy-chess",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=151976"
+}
