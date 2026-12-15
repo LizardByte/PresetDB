@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 434929,
+  "name": "My Last War",
+  "source_url": "https://www.igdb.com/games/my-last-war",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codxzq.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "My Last War",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4443870",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4443870",
+        "Linux": "setsid steam steam://rungameid/4443870",
+        "macOS": "open steam://rungameid/4443870"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "my-last-war",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=434929"
+}
