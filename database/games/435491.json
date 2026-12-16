@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 435491,
+  "name": "Haigla",
+  "source_url": "https://www.igdb.com/games/haigla",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codyib.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Haigla",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4501960",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4501960",
+        "Linux": "setsid steam steam://rungameid/4501960",
+        "macOS": "open steam://rungameid/4501960"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "haigla",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=435491"
+}
