@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 435479,
+  "name": "Gnome Reduction",
+  "source_url": "https://www.igdb.com/games/gnome-reduction",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codyhn.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Gnome Reduction",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5543100",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5543100",
+        "Linux": "setsid steam steam://rungameid/5543100",
+        "macOS": "open steam://rungameid/5543100"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "gnome-reduction",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=435479"
+}
