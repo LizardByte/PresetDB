@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 209027,
+  "name": "DarkSpace",
+  "source_url": "https://www.igdb.com/games/darkspace--1",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codyku.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "DarkSpace",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5550620",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5550620",
+        "Linux": "setsid steam steam://rungameid/5550620",
+        "macOS": "open steam://rungameid/5550620"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "darkspace--1",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=209027"
+}
