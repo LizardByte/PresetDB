@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 326712,
+  "name": "SneakBit",
+  "source_url": "https://www.igdb.com/games/sneakbit",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cobjab.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "SneakBit",
+      "os": null,
+      "method": "steam",
+      "launch_id": "3360860",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/3360860",
+        "Linux": "setsid steam steam://rungameid/3360860",
+        "macOS": "open steam://rungameid/3360860"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "sneakbit",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=326712"
+}
