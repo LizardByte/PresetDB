@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 435108,
+  "name": "Behind the Mists",
+  "source_url": "https://www.igdb.com/games/behind-the-mists",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cody6x.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Behind the Mists",
+      "os": null,
+      "method": "steam",
+      "launch_id": "3478400",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/3478400",
+        "Linux": "setsid steam steam://rungameid/3478400",
+        "macOS": "open steam://rungameid/3478400"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "behind-the-mists",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=435108"
+}
