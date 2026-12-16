@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 413445,
+  "name": "FlyFuture",
+  "source_url": "https://www.igdb.com/games/flyfuture",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cod2d5.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "FlyFuture",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5356070",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5356070",
+        "Linux": "setsid steam steam://rungameid/5356070",
+        "macOS": "open steam://rungameid/5356070"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "flyfuture",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=413445"
+}
