@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 434054,
+  "name": "Hoot",
+  "source_url": "https://www.igdb.com/games/hoot",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codwqg.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Hoot",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4536860",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4536860",
+        "Linux": "setsid steam steam://rungameid/4536860",
+        "macOS": "open steam://rungameid/4536860"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "hoot",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=434054"
+}
