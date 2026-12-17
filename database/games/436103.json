@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436103,
+  "name": "I'm Home Now",
+  "source_url": "https://www.igdb.com/games/im-home-now",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codz6m.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "I'm Home Now",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5853920",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5853920",
+        "Linux": "setsid steam steam://rungameid/5853920",
+        "macOS": "open steam://rungameid/5853920"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "im-home-now",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436103"
+}
