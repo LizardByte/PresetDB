@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436122,
+  "name": "Big Brawl",
+  "source_url": "https://www.igdb.com/games/big-brawl",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codz75.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Big Brawl",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5630750",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5630750",
+        "Linux": "setsid steam steam://rungameid/5630750",
+        "macOS": "open steam://rungameid/5630750"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "big-brawl",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436122"
+}
