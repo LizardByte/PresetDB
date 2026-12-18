@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436297,
+  "name": "Saurora",
+  "source_url": "https://www.igdb.com/games/saurora",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codzgz.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Saurora",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5570020",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5570020",
+        "Linux": "setsid steam steam://rungameid/5570020",
+        "macOS": "open steam://rungameid/5570020"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "saurora",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436297"
+}
