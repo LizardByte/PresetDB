@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436215,
+  "name": "Stan the Dumpling",
+  "source_url": "https://www.igdb.com/games/stan-the-dumpling",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codzck.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Stan the Dumpling",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4481620",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4481620",
+        "Linux": "setsid steam steam://rungameid/4481620",
+        "macOS": "open steam://rungameid/4481620"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "stan-the-dumpling",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436215"
+}
