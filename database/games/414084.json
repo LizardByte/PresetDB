@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 414084,
+  "name": "Yeet the Chest",
+  "source_url": "https://www.igdb.com/games/yeet-the-chest",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cocppd.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Yeet the Chest",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5070400",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5070400",
+        "Linux": "setsid steam steam://rungameid/5070400",
+        "macOS": "open steam://rungameid/5070400"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "yeet-the-chest",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=414084"
+}
