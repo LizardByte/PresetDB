@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436425,
+  "name": "Enter the kOS",
+  "source_url": "https://www.igdb.com/games/enter-the-kos",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codzmt.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Enter the kOS",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4414410",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4414410",
+        "Linux": "setsid steam steam://rungameid/4414410",
+        "macOS": "open steam://rungameid/4414410"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "enter-the-kos",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436425"
+}
