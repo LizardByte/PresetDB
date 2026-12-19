@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436454,
+  "name": "Rob o Bot",
+  "source_url": "https://www.igdb.com/games/rob-o-bot",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codzny.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Rob o Bot",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4503080",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4503080",
+        "Linux": "setsid steam steam://rungameid/4503080",
+        "macOS": "open steam://rungameid/4503080"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "rob-o-bot",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436454"
+}
