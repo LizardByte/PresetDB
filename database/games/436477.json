@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436477,
+  "name": "Last Stream",
+  "source_url": "https://www.igdb.com/games/last-stream",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codzoz.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Last Stream",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5047460",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5047460",
+        "Linux": "setsid steam steam://rungameid/5047460",
+        "macOS": "open steam://rungameid/5047460"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "last-stream",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436477"
+}
