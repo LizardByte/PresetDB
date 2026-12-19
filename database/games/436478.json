@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436478,
+  "name": "Sonance",
+  "source_url": "https://www.igdb.com/games/sonance",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codzoy.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Sonance",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5073650",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5073650",
+        "Linux": "setsid steam steam://rungameid/5073650",
+        "macOS": "open steam://rungameid/5073650"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "sonance",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436478"
+}
