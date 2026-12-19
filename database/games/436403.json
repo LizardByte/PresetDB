@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436403,
+  "name": "Ryze",
+  "source_url": "https://www.igdb.com/games/ryze",
+  "image_url": null,
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Ryze",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4137850",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4137850",
+        "Linux": "setsid steam steam://rungameid/4137850",
+        "macOS": "open steam://rungameid/4137850"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "ryze",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436403"
+}
