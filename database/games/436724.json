@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436724,
+  "name": "Booster Buster",
+  "source_url": "https://www.igdb.com/games/booster-buster",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codzyd.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Booster Buster",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4825400",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4825400",
+        "Linux": "setsid steam steam://rungameid/4825400",
+        "macOS": "open steam://rungameid/4825400"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "booster-buster",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436724"
+}
