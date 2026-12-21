@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 411994,
+  "name": "Nuts Pipeline",
+  "source_url": "https://www.igdb.com/games/nuts-pipeline",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cocm4a.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Nuts Pipeline",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4979930",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4979930",
+        "Linux": "setsid steam steam://rungameid/4979930",
+        "macOS": "open steam://rungameid/4979930"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "nuts-pipeline",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=411994"
+}
