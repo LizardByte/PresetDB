@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436106,
+  "name": "Handler",
+  "source_url": "https://www.igdb.com/games/handler",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codz6p.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Handler",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5830360",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5830360",
+        "Linux": "setsid steam steam://rungameid/5830360",
+        "macOS": "open steam://rungameid/5830360"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "handler",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436106"
+}
