@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 430877,
+  "name": "Cut and Dice",
+  "source_url": "https://www.igdb.com/games/cut-and-dice",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codf9q.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Cut and Dice",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5234240",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5234240",
+        "Linux": "setsid steam steam://rungameid/5234240",
+        "macOS": "open steam://rungameid/5234240"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "cut-and-dice",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=430877"
+}
