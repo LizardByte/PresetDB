@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437322,
+  "name": "Farline",
+  "source_url": "https://www.igdb.com/games/farline",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe0lo.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Farline",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5354810",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5354810",
+        "Linux": "setsid steam steam://rungameid/5354810",
+        "macOS": "open steam://rungameid/5354810"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "farline",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437322"
+}
