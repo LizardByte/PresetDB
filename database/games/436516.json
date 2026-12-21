@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436516,
+  "name": "ChompBurg",
+  "source_url": "https://www.igdb.com/games/chompburg",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codzqn.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "ChompBurg",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4616910",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4616910",
+        "Linux": "setsid steam steam://rungameid/4616910",
+        "macOS": "open steam://rungameid/4616910"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "chompburg",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436516"
+}
