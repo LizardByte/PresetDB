@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437144,
+  "name": "Chopex",
+  "source_url": "https://www.igdb.com/games/chopex",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe0h5.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Chopex",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4788530",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4788530",
+        "Linux": "setsid steam steam://rungameid/4788530",
+        "macOS": "open steam://rungameid/4788530"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "chopex",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437144"
+}
