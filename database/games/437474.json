@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437474,
+  "name": "I'm Not an Idiot",
+  "source_url": "https://www.igdb.com/games/im-not-an-idiot",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe0sr.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "I'm Not an Idiot",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5356870",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5356870",
+        "Linux": "setsid steam steam://rungameid/5356870",
+        "macOS": "open steam://rungameid/5356870"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "im-not-an-idiot",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437474"
+}
