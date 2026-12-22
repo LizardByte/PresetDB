@@ -31,7 +31,7 @@ function element(tag, className, content) {
 }
 
 function safeLink(url, text) {
-  const link = element('a', '', text);
+  const link = element('a', 'jackal-action', text);
   try {
     const parsed = new URL(url);
     if (parsed.protocol === 'https:') {
@@ -118,13 +118,13 @@ function appendIssueLinks(body, preset) {
   if (preset.origin_issue) {
     body.append(element('span', 'ms-3'), safeLink(
       'https://github.com/LizardByte/PresetDB/issues/' + preset.origin_issue,
-      'Preset issue #' + preset.origin_issue + ' ↗'
+      'Preset issue #' + preset.origin_issue
     ));
   }
   if (preset.source_issue && preset.source_issue !== preset.origin_issue) {
     body.append(element('span', 'ms-3'), safeLink(
       'https://github.com/LizardByte/PresetDB/issues/' + preset.source_issue,
-      'Latest update ↗'
+      'Latest update'
     ));
   }
 }
@@ -253,10 +253,14 @@ function boot() {
       const record = await response.json();
       if (id !== detailId) return;
       const heading = element('h2', 'fw-bold', record.name);
-      detail.replaceChildren(heading, safeLink(record.source_url, item.kind === 'game' ? 'View on IGDB ↗' : 'Official app site ↗'));
+      detail.replaceChildren(heading, safeLink(record.source_url, item.kind === 'game' ? 'View on IGDB' : 'Official app site'));
       const image = safeImage(record.image_url);
       if (image) detail.prepend(image);
-      if (record.game_db_url) detail.append(element('span', 'mx-2'), safeLink(record.game_db_url, 'View in GameDB ↗'));
+      if (record.game_db_url) {
+        const gameDB = safeLink(record.game_db_url, 'View in GameDB');
+        if (gameDB.href) gameDB.setAttribute('data-jackal-arrow', '');
+        detail.append(element('span', 'mx-2'), gameDB);
+      }
       const presets = element('div', 'row row-cols-1 row-cols-lg-2 g-4 mt-2');
       for (const preset of record.presets) presets.append(renderPresetCard(preset, item.kind));
       detail.append(presets);
