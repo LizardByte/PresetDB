@@ -1,7 +1,18 @@
 ---
 title: PresetDB
-layout: page
-full-width: true
+layout: catalog
+intro:
+  eyebrow: PresetDB
+  title: Game and app launch presets
+  description: >-
+    Community launch commands for Windows, Linux, and macOS. Browse presets, copy a command,
+    or export Sunshine application JSON.
+  actions:
+    - label: Contribute a game preset
+      url: https://github.com/LizardByte/PresetDB/issues/new/choose
+      primary: true
+    - label: Contribute an app preset
+      url: https://github.com/LizardByte/PresetDB/issues/new?template=app-preset.yml
 js:
   - /assets/js/app.js
 ---
@@ -9,17 +20,6 @@ js:
 <script>globalThis.PRESET_BASE = "{{ site.baseurl }}";</script>
 
 <div class="container my-5" id="preset-app">
-  <div class="row justify-content-center mb-5">
-    <div class="col-lg-9 text-center">
-      <h1 class="fw-bold">Game and app launch presets</h1>
-      <p class="lead">Community launch commands for Windows, Linux, and macOS. Browse presets, copy a command, or export Sunshine application JSON.</p>
-      <p>
-        <a class="btn btn-warning rounded-0 me-2 mb-2" href="https://github.com/LizardByte/PresetDB/issues/new/choose">Contribute a game preset</a>
-        <a class="btn btn-outline-secondary rounded-0 mb-2" href="https://github.com/LizardByte/PresetDB/issues/new?template=app-preset.yml">Contribute an app preset</a>
-      </p>
-    </div>
-  </div>
-
   <section aria-labelledby="browse-heading">
     <h2 id="browse-heading" class="fw-bold">Browse presets</h2>
     <div class="row g-3 mb-4">
