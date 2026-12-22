@@ -10,6 +10,7 @@ class FakeElement {
     this.children = [];
     this.handlers = {};
     this.attributes = {};
+    this.dataset = {};
     this.textContent = '';
     this.style = {};
   }
@@ -162,6 +163,25 @@ test('direct links load records independently of catalog availability and back n
   assert.equal(controls['preset-detail'].hidden, true);
   worker().handlers.error();
   assert.match(controls['preset-status'].textContent, /Search worker unavailable/);
+});
+
+test('game details mark a same-origin GameDB link for Jackal but leave invalid URLs as plain text', async t => {
+  const { controls, events } = fixture(t, '?kind=game&id=42');
+  const record = { name: 'Halo', game_db_url: 'https://example.org/GameDB/games/42/', presets: [] };
+  globalThis.fetch = async () => ({ ok: true, json: async () => record });
+  const gameDB = () => controls['preset-detail'].children.find(node => node.textContent === 'View in GameDB');
+
+  boot();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(gameDB().href, record.game_db_url);
+  assert.equal(gameDB().className, 'jackal-action');
+  assert.equal(gameDB().dataset.jackalArrow, '');
+
+  record.game_db_url = 'invalid';
+  events.popstate();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(gameDB().href, undefined);
+  assert.equal(gameDB().dataset.jackalArrow, undefined);
 });
 
 test('selecting a card keeps its direct link and superseded detail responses cannot overwrite it', async t => {
