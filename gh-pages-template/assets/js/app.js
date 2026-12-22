@@ -257,9 +257,7 @@ function boot() {
       const image = safeImage(record.image_url);
       if (image) detail.prepend(image);
       if (record.game_db_url) {
-        const gameDB = safeLink(record.game_db_url, 'View in GameDB');
-        if (gameDB.href) gameDB.dataset.jackalArrow = '';
-        detail.append(element('span', 'mx-2'), gameDB);
+        detail.append(element('span', 'mx-2'), safeLink(record.game_db_url, 'View in GameDB'));
       }
       const presets = element('div', 'row row-cols-1 row-cols-lg-2 g-4 mt-2');
       for (const preset of record.presets) presets.append(renderPresetCard(preset, item.kind));

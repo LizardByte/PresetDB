@@ -165,7 +165,7 @@ test('direct links load records independently of catalog availability and back n
   assert.match(controls['preset-status'].textContent, /Search worker unavailable/);
 });
 
-test('game details mark a same-origin GameDB link for Jackal but leave invalid URLs as plain text', async t => {
+test('game details leave the GameDB arrow to Jackal and invalid URLs as plain text', async t => {
   const { controls, events } = fixture(t, '?kind=game&id=42');
   const record = { name: 'Halo', game_db_url: 'https://example.org/GameDB/games/42/', presets: [] };
   globalThis.fetch = async () => ({ ok: true, json: async () => record });
@@ -175,7 +175,7 @@ test('game details mark a same-origin GameDB link for Jackal but leave invalid U
   await new Promise(resolve => setImmediate(resolve));
   assert.equal(gameDB().href, record.game_db_url);
   assert.equal(gameDB().className, 'jackal-action');
-  assert.equal(gameDB().dataset.jackalArrow, '');
+  assert.equal(gameDB().dataset.jackalArrow, undefined);
 
   record.game_db_url = 'invalid';
   events.popstate();
