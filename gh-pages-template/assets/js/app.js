@@ -258,7 +258,7 @@ function boot() {
       if (image) detail.prepend(image);
       if (record.game_db_url) {
         const gameDB = safeLink(record.game_db_url, 'View in GameDB');
-        if (gameDB.href) gameDB.setAttribute('data-jackal-arrow', '');
+        if (gameDB.href) gameDB.dataset.jackalArrow = '';
         detail.append(element('span', 'mx-2'), gameDB);
       }
       const presets = element('div', 'row row-cols-1 row-cols-lg-2 g-4 mt-2');
