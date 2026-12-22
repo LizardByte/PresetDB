@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437471,
+  "name": "Spacel",
+  "source_url": "https://www.igdb.com/games/spacel",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe0sm.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Spacel",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4668830",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4668830",
+        "Linux": "setsid steam steam://rungameid/4668830",
+        "macOS": "open steam://rungameid/4668830"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "spacel",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437471"
+}
