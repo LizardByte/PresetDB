@@ -222,9 +222,8 @@ function boot() {
       button.type = 'button';
       const image = safeImage(item.image_url);
       if (image) button.append(image);
-      button.append(element('span', 'text-uppercase small text-warning fw-bold', item.kind));
-      button.append(element('span', 'd-block h5 mt-2 mb-1 fw-bold', item.name));
-      button.append(element('span', 'd-block text-muted', `${item.preset_count} preset${item.preset_count === 1 ? '' : 's'} · ${item.operating_systems.join(', ')}`));
+      button.append(element('strong', 'preset-name', item.name));
+      button.append(element('span', 'preset-meta', `${item.preset_count} preset${item.preset_count === 1 ? '' : 's'} · ${item.operating_systems.join(', ')}`));
       const methodBadges = browseMethodBadges(item.launch_methods);
       if (methodBadges) button.append(methodBadges);
       button.addEventListener('click', () => {

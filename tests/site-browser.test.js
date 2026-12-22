@@ -87,6 +87,9 @@ test('browser renders one page, navigates it, and resets pagination when filters
   assert.equal(calls.length, 0);
   worker().handlers.message({ data: { id: worker().messages.at(-1).id, result: result() } });
   assert.equal(controls['preset-list'].children.length, 24);
+  const first = controls['preset-list'].children[0].children[0];
+  assert.equal(first.children[0].textContent, 'Game 1');
+  assert.equal(first.children[1].textContent, '1 preset · Windows');
   assert.match(controls['preset-status'].textContent, /50 games and apps found.*Showing 1–24/);
   assert.equal(controls['preset-previous'].disabled, true);
   assert.equal(controls['preset-next'].disabled, false);
