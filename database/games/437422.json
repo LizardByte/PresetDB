@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437422,
+  "name": "Rugged",
+  "source_url": "https://www.igdb.com/games/rugged",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe0o9.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Rugged",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5588110",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5588110",
+        "Linux": "setsid steam steam://rungameid/5588110",
+        "macOS": "open steam://rungameid/5588110"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "rugged",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437422"
+}
