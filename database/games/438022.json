@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438022,
+  "name": "Gamble Taker",
+  "source_url": "https://www.igdb.com/games/gamble-taker",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe1d0.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Gamble Taker",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5709890",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5709890",
+        "Linux": "setsid steam steam://rungameid/5709890",
+        "macOS": "open steam://rungameid/5709890"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "gamble-taker",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438022"
+}
