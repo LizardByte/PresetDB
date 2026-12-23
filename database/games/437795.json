@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437795,
+  "name": "Wintermarkt",
+  "source_url": "https://www.igdb.com/games/wintermarkt",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe13p.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Wintermarkt",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5632310",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5632310",
+        "Linux": "setsid steam steam://rungameid/5632310",
+        "macOS": "open steam://rungameid/5632310"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "wintermarkt",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437795"
+}
