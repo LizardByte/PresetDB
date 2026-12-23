@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437678,
+  "name": "Rolling Cheese",
+  "source_url": "https://www.igdb.com/games/rolling-cheese",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe10p.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Rolling Cheese",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5377800",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5377800",
+        "Linux": "setsid steam steam://rungameid/5377800",
+        "macOS": "open steam://rungameid/5377800"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "rolling-cheese",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437678"
+}
