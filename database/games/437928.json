@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437928,
+  "name": "Old School Golf",
+  "source_url": "https://www.igdb.com/games/old-school-golf",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe189.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Old School Golf",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5605180",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5605180",
+        "Linux": "setsid steam steam://rungameid/5605180",
+        "macOS": "open steam://rungameid/5605180"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "old-school-golf",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437928"
+}
