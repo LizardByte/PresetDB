@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437918,
+  "name": "Realm Lords",
+  "source_url": "https://www.igdb.com/games/realm-lords",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe17u.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Realm Lords",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5626530",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5626530",
+        "Linux": "setsid steam steam://rungameid/5626530",
+        "macOS": "open steam://rungameid/5626530"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "realm-lords",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437918"
+}
