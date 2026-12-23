@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437986,
+  "name": "You Must Play",
+  "source_url": "https://www.igdb.com/games/you-must-play",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe1a7.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "You Must Play",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5774960",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5774960",
+        "Linux": "setsid steam steam://rungameid/5774960",
+        "macOS": "open steam://rungameid/5774960"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "you-must-play",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437986"
+}
