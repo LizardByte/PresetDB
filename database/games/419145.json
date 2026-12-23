@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 419145,
+  "name": "Into the Darkness",
+  "source_url": "https://www.igdb.com/games/into-the-darkness",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cocy9g.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Into the Darkness",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5576200",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5576200",
+        "Linux": "setsid steam steam://rungameid/5576200",
+        "macOS": "open steam://rungameid/5576200"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "into-the-darkness",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=419145"
+}
