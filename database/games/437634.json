@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437634,
+  "name": "DataFactory",
+  "source_url": "https://www.igdb.com/games/datafactory",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe0yw.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "DataFactory",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5541790",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5541790",
+        "Linux": "setsid steam steam://rungameid/5541790",
+        "macOS": "open steam://rungameid/5541790"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "datafactory",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437634"
+}
