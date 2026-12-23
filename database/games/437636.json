@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437636,
+  "name": "Fishpals",
+  "source_url": "https://www.igdb.com/games/fishpals",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe0z2.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Fishpals",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5266510",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5266510",
+        "Linux": "setsid steam steam://rungameid/5266510",
+        "macOS": "open steam://rungameid/5266510"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "fishpals",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437636"
+}
