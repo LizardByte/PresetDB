@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437640,
+  "name": "Duck It",
+  "source_url": "https://www.igdb.com/games/duck-it",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe0ys.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Duck It",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5470710",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5470710",
+        "Linux": "setsid steam steam://rungameid/5470710",
+        "macOS": "open steam://rungameid/5470710"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "duck-it",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437640"
+}
