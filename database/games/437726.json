@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437726,
+  "name": "Free the Statue",
+  "source_url": "https://www.igdb.com/games/free-the-statue",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe11v.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Free the Statue",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5511860",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5511860",
+        "Linux": "setsid steam steam://rungameid/5511860",
+        "macOS": "open steam://rungameid/5511860"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "free-the-statue",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437726"
+}
