@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437613,
+  "name": "Windhaven",
+  "source_url": "https://www.igdb.com/games/windhaven",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe0yg.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Windhaven",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5539320",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5539320",
+        "Linux": "setsid steam steam://rungameid/5539320",
+        "macOS": "open steam://rungameid/5539320"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "windhaven",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437613"
+}
