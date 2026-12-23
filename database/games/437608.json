@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437608,
+  "name": "Swarmkeeper",
+  "source_url": "https://www.igdb.com/games/swarmkeeper",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe0y6.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Swarmkeeper",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5094090",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5094090",
+        "Linux": "setsid steam steam://rungameid/5094090",
+        "macOS": "open steam://rungameid/5094090"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "swarmkeeper",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437608"
+}
