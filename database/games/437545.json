@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437545,
+  "name": "Regalia Chess",
+  "source_url": "https://www.igdb.com/games/regalia-chess",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe0w6.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Regalia Chess",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5604700",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5604700",
+        "Linux": "setsid steam steam://rungameid/5604700",
+        "macOS": "open steam://rungameid/5604700"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "regalia-chess",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437545"
+}
