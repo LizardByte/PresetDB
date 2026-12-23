@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 435766,
+  "name": "Night Portable",
+  "source_url": "https://www.igdb.com/games/night-portable",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codyts.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Night Portable",
+      "os": null,
+      "method": "steam",
+      "launch_id": "3991760",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/3991760",
+        "Linux": "setsid steam steam://rungameid/3991760",
+        "macOS": "open steam://rungameid/3991760"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "night-portable",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=435766"
+}
