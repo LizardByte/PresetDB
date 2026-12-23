@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437742,
+  "name": "Word War",
+  "source_url": "https://www.igdb.com/games/word-war",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe12n.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Word War",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5538160",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5538160",
+        "Linux": "setsid steam steam://rungameid/5538160",
+        "macOS": "open steam://rungameid/5538160"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "word-war",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437742"
+}
