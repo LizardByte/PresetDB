@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437715,
+  "name": "Join the Band!",
+  "source_url": "https://www.igdb.com/games/join-the-band",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe11o.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Join the Band!",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5346910",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5346910",
+        "Linux": "setsid steam steam://rungameid/5346910",
+        "macOS": "open steam://rungameid/5346910"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "join-the-band",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437715"
+}
