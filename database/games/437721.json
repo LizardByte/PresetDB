@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437721,
+  "name": "ManaBorne",
+  "source_url": "https://www.igdb.com/games/manaborne",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe120.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "ManaBorne",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4667510",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4667510",
+        "Linux": "setsid steam steam://rungameid/4667510",
+        "macOS": "open steam://rungameid/4667510"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "manaborne",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437721"
+}
