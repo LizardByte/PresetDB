@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438002,
+  "name": "Couch Potato",
+  "source_url": "https://www.igdb.com/games/couch-potato",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe1ay.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Couch Potato",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5632700",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5632700",
+        "Linux": "setsid steam steam://rungameid/5632700",
+        "macOS": "open steam://rungameid/5632700"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "couch-potato",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438002"
+}
