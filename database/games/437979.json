@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437979,
+  "name": "Goon Squad",
+  "source_url": "https://www.igdb.com/games/goon-squad",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe19y.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Goon Squad",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5539030",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5539030",
+        "Linux": "setsid steam steam://rungameid/5539030",
+        "macOS": "open steam://rungameid/5539030"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "goon-squad",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437979"
+}
