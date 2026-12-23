@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437907,
+  "name": "One More Potato",
+  "source_url": "https://www.igdb.com/games/one-more-potato",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe17d.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "One More Potato",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5582900",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5582900",
+        "Linux": "setsid steam steam://rungameid/5582900",
+        "macOS": "open steam://rungameid/5582900"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "one-more-potato",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437907"
+}
