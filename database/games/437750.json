@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437750,
+  "name": "It's All Ogre",
+  "source_url": "https://www.igdb.com/games/its-all-ogre",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe12o.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "It's All Ogre",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4980420",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4980420",
+        "Linux": "setsid steam steam://rungameid/4980420",
+        "macOS": "open steam://rungameid/4980420"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "its-all-ogre",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437750"
+}
