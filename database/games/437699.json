@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437699,
+  "name": "Odd Exit",
+  "source_url": "https://www.igdb.com/games/odd-exit",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe118.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Odd Exit",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5617100",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5617100",
+        "Linux": "setsid steam steam://rungameid/5617100",
+        "macOS": "open steam://rungameid/5617100"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "odd-exit",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437699"
+}
