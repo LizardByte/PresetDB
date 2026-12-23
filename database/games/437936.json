@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437936,
+  "name": "Grandpa's Basement",
+  "source_url": "https://www.igdb.com/games/grandpas-basement",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe186.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Grandpa's Basement",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4540620",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4540620",
+        "Linux": "setsid steam steam://rungameid/4540620",
+        "macOS": "open steam://rungameid/4540620"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "grandpas-basement",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437936"
+}
