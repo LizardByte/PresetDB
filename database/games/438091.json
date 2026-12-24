@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438091,
+  "name": "Catomino",
+  "source_url": "https://www.igdb.com/games/catomino",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe1fc.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Catomino",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4303380",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4303380",
+        "Linux": "setsid steam steam://rungameid/4303380",
+        "macOS": "open steam://rungameid/4303380"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "catomino",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438091"
+}
