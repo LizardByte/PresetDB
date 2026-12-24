@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436006,
+  "name": "Overhaul: Video Store",
+  "source_url": "https://www.igdb.com/games/overhaul-video-store",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codz1o.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Overhaul: Video Store",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5458130",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5458130",
+        "Linux": "setsid steam steam://rungameid/5458130",
+        "macOS": "open steam://rungameid/5458130"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "overhaul-video-store",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436006"
+}
