@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438080,
+  "name": "Crown Me Again",
+  "source_url": "https://www.igdb.com/games/crown-me-again",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe1em.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Crown Me Again",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5291000",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5291000",
+        "Linux": "setsid steam steam://rungameid/5291000",
+        "macOS": "open steam://rungameid/5291000"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "crown-me-again",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438080"
+}
