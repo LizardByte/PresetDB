@@ -31,7 +31,7 @@ function element(tag, className, content) {
 }
 
 function safeLink(url, text) {
-  const link = element('a', '', text);
+  const link = element('a', 'jackal-action', text);
   try {
     const parsed = new URL(url);
     if (parsed.protocol === 'https:') {
@@ -118,13 +118,13 @@ function appendIssueLinks(body, preset) {
   if (preset.origin_issue) {
     body.append(element('span', 'ms-3'), safeLink(
       'https://github.com/LizardByte/PresetDB/issues/' + preset.origin_issue,
-      'Preset issue #' + preset.origin_issue + ' ↗'
+      'Preset issue #' + preset.origin_issue
     ));
   }
   if (preset.source_issue && preset.source_issue !== preset.origin_issue) {
     body.append(element('span', 'ms-3'), safeLink(
       'https://github.com/LizardByte/PresetDB/issues/' + preset.source_issue,
-      'Latest update ↗'
+      'Latest update'
     ));
   }
 }
@@ -222,9 +222,8 @@ function boot() {
       button.type = 'button';
       const image = safeImage(item.image_url);
       if (image) button.append(image);
-      button.append(element('span', 'text-uppercase small text-warning fw-bold', item.kind));
-      button.append(element('span', 'd-block h5 mt-2 mb-1 fw-bold', item.name));
-      button.append(element('span', 'd-block text-muted', `${item.preset_count} preset${item.preset_count === 1 ? '' : 's'} · ${item.operating_systems.join(', ')}`));
+      button.append(element('strong', 'preset-name', item.name));
+      button.append(element('span', 'preset-meta', `${item.preset_count} preset${item.preset_count === 1 ? '' : 's'} · ${item.operating_systems.join(', ')}`));
       const methodBadges = browseMethodBadges(item.launch_methods);
       if (methodBadges) button.append(methodBadges);
       button.addEventListener('click', () => {
@@ -254,10 +253,12 @@ function boot() {
       const record = await response.json();
       if (id !== detailId) return;
       const heading = element('h2', 'fw-bold', record.name);
-      detail.replaceChildren(heading, safeLink(record.source_url, item.kind === 'game' ? 'View on IGDB ↗' : 'Official app site ↗'));
+      detail.replaceChildren(heading, safeLink(record.source_url, item.kind === 'game' ? 'View on IGDB' : 'Official app site'));
       const image = safeImage(record.image_url);
       if (image) detail.prepend(image);
-      if (record.game_db_url) detail.append(element('span', 'mx-2'), safeLink(record.game_db_url, 'View in GameDB ↗'));
+      if (record.game_db_url) {
+        detail.append(element('span', 'mx-2'), safeLink(record.game_db_url, 'View in GameDB'));
+      }
       const presets = element('div', 'row row-cols-1 row-cols-lg-2 g-4 mt-2');
       for (const preset of record.presets) presets.append(renderPresetCard(preset, item.kind));
       detail.append(presets);

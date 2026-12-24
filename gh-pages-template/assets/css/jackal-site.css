@@ -1,0 +1,19 @@
+#preset-app :is(#browse-heading, #preset-detail) { margin-top: 2.5rem; }
+#preset-list { align-items: stretch; }
+#preset-list button {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: .6rem;
+  color: inherit;
+  font: inherit;
+  width: 100%;
+  height: 100%;
+}
+#preset-list button:hover { border-color: var(--jackal-accent); background: var(--jackal-muted-surface); }
+#preset-list img { height: 8rem; }
+#preset-list .preset-name { font-size: 1.1rem; line-height: 1.35; }
+#preset-list .preset-meta { color: var(--jackal-muted); font-size: .88rem; margin-top: auto; }
+#preset-app .badge { margin: .15rem; background: var(--jackal-accent-soft); color: var(--jackal-accent); }
+#preset-detail .card-body > * + * { margin-top: .8rem; }
+#preset-app nav { flex-wrap: wrap; }

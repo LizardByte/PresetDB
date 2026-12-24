@@ -24,12 +24,23 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
 
-      # GameDB publishes its database on gh-pages.
+      - name: Select GameDB data branch
+        id: gamedb
+        shell: bash
+        run: |
+          snapshot=$(git ls-remote "$GITHUB_SERVER_URL/LizardByte/GameDB.git" refs/heads/database)
+          if [[ -n "$snapshot" ]]; then
+            echo "ref=database" >> "$GITHUB_OUTPUT"
+          else
+            # Both sites can migrate together while GameDB builds its first snapshot.
+            echo "ref=gh-pages" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Checkout GameDB database
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           repository: LizardByte/GameDB
-          ref: gh-pages
+          ref: ${{ steps.gamedb.outputs.ref }}
           path: gamedb
           sparse-checkout: |
             /games/

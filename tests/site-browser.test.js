@@ -10,6 +10,7 @@ class FakeElement {
     this.children = [];
     this.handlers = {};
     this.attributes = {};
+    this.dataset = {};
     this.textContent = '';
     this.style = {};
   }
@@ -87,6 +88,9 @@ test('browser renders one page, navigates it, and resets pagination when filters
   assert.equal(calls.length, 0);
   worker().handlers.message({ data: { id: worker().messages.at(-1).id, result: result() } });
   assert.equal(controls['preset-list'].children.length, 24);
+  const first = controls['preset-list'].children[0].children[0];
+  assert.equal(first.children[0].textContent, 'Game 1');
+  assert.equal(first.children[1].textContent, '1 preset · Windows');
   assert.match(controls['preset-status'].textContent, /50 games and apps found.*Showing 1–24/);
   assert.equal(controls['preset-previous'].disabled, true);
   assert.equal(controls['preset-next'].disabled, false);
@@ -159,6 +163,25 @@ test('direct links load records independently of catalog availability and back n
   assert.equal(controls['preset-detail'].hidden, true);
   worker().handlers.error();
   assert.match(controls['preset-status'].textContent, /Search worker unavailable/);
+});
+
+test('game details leave the GameDB arrow to Jackal and invalid URLs as plain text', async t => {
+  const { controls, events } = fixture(t, '?kind=game&id=42');
+  const record = { name: 'Halo', game_db_url: 'https://example.org/GameDB/games/42/', presets: [] };
+  globalThis.fetch = async () => ({ ok: true, json: async () => record });
+  const gameDB = () => controls['preset-detail'].children.find(node => node.textContent === 'View in GameDB');
+
+  boot();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(gameDB().href, record.game_db_url);
+  assert.equal(gameDB().className, 'jackal-action');
+  assert.equal(gameDB().dataset.jackalArrow, undefined);
+
+  record.game_db_url = 'invalid';
+  events.popstate();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(gameDB().href, undefined);
+  assert.equal(gameDB().dataset.jackalArrow, undefined);
 });
 
 test('selecting a card keeps its direct link and superseded detail responses cannot overwrite it', async t => {
