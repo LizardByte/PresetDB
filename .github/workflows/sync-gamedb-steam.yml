@@ -24,12 +24,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
 
-      # GameDB publishes its database on gh-pages.
       - name: Checkout GameDB database
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           repository: LizardByte/GameDB
-          ref: gh-pages
+          ref: database
           path: gamedb
           sparse-checkout: |
             /games/
