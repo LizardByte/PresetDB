@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438161,
+  "name": "Last Post",
+  "source_url": "https://www.igdb.com/games/last-post",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe1jo.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Last Post",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5783180",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5783180",
+        "Linux": "setsid steam steam://rungameid/5783180",
+        "macOS": "open steam://rungameid/5783180"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "last-post",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438161"
+}
