@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 428399,
+  "name": "Pet That Dog",
+  "source_url": "https://www.igdb.com/games/pet-that-dog",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codbci.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Pet That Dog",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4817200",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4817200",
+        "Linux": "setsid steam steam://rungameid/4817200",
+        "macOS": "open steam://rungameid/4817200"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "pet-that-dog",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=428399"
+}
