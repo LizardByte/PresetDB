@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438303,
+  "name": "Psychobyl",
+  "source_url": "https://www.igdb.com/games/psychobyl",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe1py.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Psychobyl",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4514090",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4514090",
+        "Linux": "setsid steam steam://rungameid/4514090",
+        "macOS": "open steam://rungameid/4514090"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "psychobyl",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438303"
+}
