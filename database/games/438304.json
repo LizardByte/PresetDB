@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438304,
+  "name": "Music Manager",
+  "source_url": "https://www.igdb.com/games/music-manager",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe1q1.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Music Manager",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4611240",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4611240",
+        "Linux": "setsid steam steam://rungameid/4611240",
+        "macOS": "open steam://rungameid/4611240"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "music-manager",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438304"
+}
