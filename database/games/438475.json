@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438475,
+  "name": "Natty or Not",
+  "source_url": "https://www.igdb.com/games/natty-or-not",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe1wi.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Natty or Not",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5883980",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5883980",
+        "Linux": "setsid steam steam://rungameid/5883980",
+        "macOS": "open steam://rungameid/5883980"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "natty-or-not",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438475"
+}
