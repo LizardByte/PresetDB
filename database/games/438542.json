@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438542,
+  "name": "Sunderstar",
+  "source_url": "https://www.igdb.com/games/sunderstar",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe200.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Sunderstar",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5345480",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5345480",
+        "Linux": "setsid steam steam://rungameid/5345480",
+        "macOS": "open steam://rungameid/5345480"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "sunderstar",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438542"
+}
