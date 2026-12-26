@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438640,
+  "name": "Yambify",
+  "source_url": "https://www.igdb.com/games/yambify",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe24d.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Yambify",
+      "os": null,
+      "method": "steam",
+      "launch_id": "2962790",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/2962790",
+        "Linux": "setsid steam steam://rungameid/2962790",
+        "macOS": "open steam://rungameid/2962790"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "yambify",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438640"
+}
