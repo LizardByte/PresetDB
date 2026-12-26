@@ -2,9 +2,6 @@
 name: Build Pages
 permissions: {}
 
-env:
-  NODE_VERSION: '24'
-
 on:
   pull_request:
   push:
@@ -34,7 +31,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7.2.0
         with:
-          node-version: ${{ env.NODE_VERSION }}
+          node-version: '24'
 
       - name: Restore ProtonDB ratings
         id: protondb-cache

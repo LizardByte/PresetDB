@@ -3,9 +3,6 @@ name: Approve preset request
 run-name: ${{ github.event.label.name }} ${{ github.event.issue.title }}
 permissions: {}
 
-env:
-  NODE_VERSION: '24'
-
 on:
   issues:
     types:
@@ -50,7 +47,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7.2.0
         with:
-          node-version: ${{ env.NODE_VERSION }}
+          node-version: '24'
 
       - name: Verify issue has not changed
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3  # v9.0.0

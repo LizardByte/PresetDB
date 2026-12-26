@@ -2,9 +2,6 @@
 name: Check preset request
 permissions: {}
 
-env:
-  NODE_VERSION: '24'
-
 on:
   issues:
     types:
@@ -56,7 +53,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7.2.0
         with:
-          node-version: ${{ env.NODE_VERSION }}
+          node-version: '24'
 
       - name: Validate request
         id: validate
