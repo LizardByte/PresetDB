@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 436635,
+  "name": "Sort the Cats",
+  "source_url": "https://www.igdb.com/games/sort-the-cats",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe2b9.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Sort the Cats",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5278000",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5278000",
+        "Linux": "setsid steam steam://rungameid/5278000",
+        "macOS": "open steam://rungameid/5278000"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "sort-the-cats",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=436635"
+}
