@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438784,
+  "name": "My Frozen Lake",
+  "source_url": "https://www.igdb.com/games/my-frozen-lake",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe29f.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "My Frozen Lake",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5795540",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5795540",
+        "Linux": "setsid steam steam://rungameid/5795540",
+        "macOS": "open steam://rungameid/5795540"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "my-frozen-lake",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438784"
+}
