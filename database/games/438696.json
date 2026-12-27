@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438696,
+  "name": "Splitbeat",
+  "source_url": "https://www.igdb.com/games/splitbeat",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe279.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Splitbeat",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5043970",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5043970",
+        "Linux": "setsid steam steam://rungameid/5043970",
+        "macOS": "open steam://rungameid/5043970"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "splitbeat",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438696"
+}
