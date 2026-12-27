@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438726,
+  "name": "Chaos Cinema",
+  "source_url": "https://www.igdb.com/games/chaos-cinema",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe289.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Chaos Cinema",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4939110",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4939110",
+        "Linux": "setsid steam steam://rungameid/4939110",
+        "macOS": "open steam://rungameid/4939110"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "chaos-cinema",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438726"
+}
