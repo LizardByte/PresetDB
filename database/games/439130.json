@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 439130,
+  "name": "Singularity",
+  "source_url": "https://www.igdb.com/games/singularity--8",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe2r2.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Singularity",
+      "os": null,
+      "method": "steam",
+      "launch_id": "3962940",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/3962940",
+        "Linux": "setsid steam steam://rungameid/3962940",
+        "macOS": "open steam://rungameid/3962940"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "singularity--8",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=439130"
+}
