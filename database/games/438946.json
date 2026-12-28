@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438946,
+  "name": "The Backlog",
+  "source_url": "https://www.igdb.com/games/the-backlog",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe2gu.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "The Backlog",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5354240",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5354240",
+        "Linux": "setsid steam steam://rungameid/5354240",
+        "macOS": "open steam://rungameid/5354240"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "the-backlog",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438946"
+}
