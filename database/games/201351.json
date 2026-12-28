@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 201351,
+  "name": "Sunshine Days",
+  "source_url": "https://www.igdb.com/games/sunshine-days",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co4r7l.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Sunshine Days",
+      "os": null,
+      "method": "steam",
+      "launch_id": "2462300",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/2462300",
+        "Linux": "setsid steam steam://rungameid/2462300",
+        "macOS": "open steam://rungameid/2462300"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "sunshine-days",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=201351"
+}
