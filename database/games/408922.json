@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 408922,
+  "name": "Rally King",
+  "source_url": "https://www.igdb.com/games/rally-king",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coccr7.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Rally King",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4868090",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4868090",
+        "Linux": "setsid steam steam://rungameid/4868090",
+        "macOS": "open steam://rungameid/4868090"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "rally-king",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=408922"
+}
