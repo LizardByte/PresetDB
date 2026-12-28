@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 379830,
+  "name": "The Last Feather",
+  "source_url": "https://www.igdb.com/games/the-last-feather",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cobw1u.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "The Last Feather",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4180010",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4180010",
+        "Linux": "setsid steam steam://rungameid/4180010",
+        "macOS": "open steam://rungameid/4180010"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "the-last-feather",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=379830"
+}
