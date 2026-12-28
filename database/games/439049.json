@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 439049,
+  "name": "Moji Snake",
+  "source_url": "https://www.igdb.com/games/moji-snake",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe2lz.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Moji Snake",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5552090",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5552090",
+        "Linux": "setsid steam steam://rungameid/5552090",
+        "macOS": "open steam://rungameid/5552090"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "moji-snake",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=439049"
+}
