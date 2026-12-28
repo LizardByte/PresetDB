@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437219,
+  "name": "Solenoid",
+  "source_url": "https://www.igdb.com/games/solenoid",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe2q3.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Solenoid",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4980300",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4980300",
+        "Linux": "setsid steam steam://rungameid/4980300",
+        "macOS": "open steam://rungameid/4980300"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "solenoid",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437219"
+}
