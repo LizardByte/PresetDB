@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 438962,
+  "name": "Too Much Popcorn",
+  "source_url": "https://www.igdb.com/games/too-much-popcorn",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe2hx.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Too Much Popcorn",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5870130",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5870130",
+        "Linux": "setsid steam steam://rungameid/5870130",
+        "macOS": "open steam://rungameid/5870130"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "too-much-popcorn",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=438962"
+}
