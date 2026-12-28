@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 439190,
+  "name": "Bunnyhop",
+  "source_url": "https://www.igdb.com/games/bunnyhop",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe2vl.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Bunnyhop",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5001890",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5001890",
+        "Linux": "setsid steam steam://rungameid/5001890",
+        "macOS": "open steam://rungameid/5001890"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "bunnyhop",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=439190"
+}
