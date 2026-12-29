@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 246264,
+  "name": "Lost Lands",
+  "source_url": "https://www.igdb.com/games/lost-lands",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co6fs3.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Lost Lands",
+      "os": null,
+      "method": "steam",
+      "launch_id": "2345940",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/2345940",
+        "Linux": "setsid steam steam://rungameid/2345940",
+        "macOS": "open steam://rungameid/2345940"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "lost-lands",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=246264"
+}
