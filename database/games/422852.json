@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 422852,
+  "name": "Cluckopia",
+  "source_url": "https://www.igdb.com/games/cluckopia",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cod5vf.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Cluckopia",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5074340",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5074340",
+        "Linux": "setsid steam steam://rungameid/5074340",
+        "macOS": "open steam://rungameid/5074340"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "cluckopia",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=422852"
+}
