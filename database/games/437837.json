@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437837,
+  "name": "StockTrainer",
+  "source_url": "https://www.igdb.com/games/stocktrainer",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe32g.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "StockTrainer",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4828080",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4828080",
+        "Linux": "setsid steam steam://rungameid/4828080",
+        "macOS": "open steam://rungameid/4828080"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "stocktrainer",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437837"
+}
