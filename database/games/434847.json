@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 434847,
+  "name": "Sort the Teddies",
+  "source_url": "https://www.igdb.com/games/sort-the-teddies",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codxvc.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Sort the Teddies",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5711360",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5711360",
+        "Linux": "setsid steam steam://rungameid/5711360",
+        "macOS": "open steam://rungameid/5711360"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "sort-the-teddies",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=434847"
+}
