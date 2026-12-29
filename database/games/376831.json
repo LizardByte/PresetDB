@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 376831,
+  "name": "Magicat",
+  "source_url": "https://www.igdb.com/games/magicat--1",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coatlz.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Magicat",
+      "os": null,
+      "method": "steam",
+      "launch_id": "2957840",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/2957840",
+        "Linux": "setsid steam steam://rungameid/2957840",
+        "macOS": "open steam://rungameid/2957840"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "magicat--1",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=376831"
+}
