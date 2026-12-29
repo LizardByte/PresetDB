@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 200723,
+  "name": "My Colony 2",
+  "source_url": "https://www.igdb.com/games/my-colony-2",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/co4qnk.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "My Colony 2",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5510020",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5510020",
+        "Linux": "setsid steam steam://rungameid/5510020",
+        "macOS": "open steam://rungameid/5510020"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "my-colony-2",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=200723"
+}
