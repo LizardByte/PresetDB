@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 439361,
+  "name": "Rob a Dragon",
+  "source_url": "https://www.igdb.com/games/rob-a-dragon",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe34a.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Rob a Dragon",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5792080",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5792080",
+        "Linux": "setsid steam steam://rungameid/5792080",
+        "macOS": "open steam://rungameid/5792080"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "rob-a-dragon",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=439361"
+}
