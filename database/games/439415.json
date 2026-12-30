@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 439415,
+  "name": "Melt.exe",
+  "source_url": "https://www.igdb.com/games/melt-dot-exe",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe35n.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Melt.exe",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5792110",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5792110",
+        "Linux": "setsid steam steam://rungameid/5792110",
+        "macOS": "open steam://rungameid/5792110"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "melt-dot-exe",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=439415"
+}
