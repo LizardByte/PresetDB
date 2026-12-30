@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 439362,
+  "name": "Idle Locker",
+  "source_url": "https://www.igdb.com/games/idle-locker",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe34b.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Idle Locker",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5600000",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5600000",
+        "Linux": "setsid steam steam://rungameid/5600000",
+        "macOS": "open steam://rungameid/5600000"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "idle-locker",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=439362"
+}
