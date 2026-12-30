@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 432098,
+  "name": "Some Watermelon Simulator",
+  "source_url": "https://www.igdb.com/games/some-watermelon-simulator",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/codsrb.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Some Watermelon Simulator",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4694630",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4694630",
+        "Linux": "setsid steam steam://rungameid/4694630",
+        "macOS": "open steam://rungameid/4694630"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "some-watermelon-simulator",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=432098"
+}
