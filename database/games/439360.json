@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 439360,
+  "name": "Don't Rewind",
+  "source_url": "https://www.igdb.com/games/dont-rewind",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe349.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Don't Rewind",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5727030",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5727030",
+        "Linux": "setsid steam steam://rungameid/5727030",
+        "macOS": "open steam://rungameid/5727030"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "dont-rewind",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=439360"
+}
