@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 435122,
+  "name": "Barrel",
+  "source_url": "https://www.igdb.com/games/barrel",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cody75.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Barrel",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4038100",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4038100",
+        "Linux": "setsid steam steam://rungameid/4038100",
+        "macOS": "open steam://rungameid/4038100"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "barrel",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=435122"
+}
