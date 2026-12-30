@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 437235,
+  "name": "Mandem Wars",
+  "source_url": "https://www.igdb.com/games/mandem-wars",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe37t.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Mandem Wars",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5658570",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5658570",
+        "Linux": "setsid steam steam://rungameid/5658570",
+        "macOS": "open steam://rungameid/5658570"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "mandem-wars",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=437235"
+}
