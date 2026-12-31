@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 439788,
+  "name": "Paperstack",
+  "source_url": "https://www.igdb.com/games/paperstack",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe3ln.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Paperstack",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5114800",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5114800",
+        "Linux": "setsid steam steam://rungameid/5114800",
+        "macOS": "open steam://rungameid/5114800"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "paperstack",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=439788"
+}
