@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 413974,
+  "name": "Satanic Panic",
+  "source_url": "https://www.igdb.com/games/satanic-panic",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/cocph9.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Satanic Panic",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4607150",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4607150",
+        "Linux": "setsid steam steam://rungameid/4607150",
+        "macOS": "open steam://rungameid/4607150"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "satanic-panic",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=413974"
+}
