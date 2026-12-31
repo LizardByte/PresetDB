@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 439793,
+  "name": "The Last Gate",
+  "source_url": "https://www.igdb.com/games/the-last-gate",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe3lx.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "The Last Gate",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5461300",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5461300",
+        "Linux": "setsid steam steam://rungameid/5461300",
+        "macOS": "open steam://rungameid/5461300"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "the-last-gate",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=439793"
+}
