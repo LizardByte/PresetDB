@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 439900,
+  "name": "Alura Quest",
+  "source_url": "https://www.igdb.com/games/alura-quest",
+  "image_url": null,
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Alura Quest",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5589040",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5589040",
+        "Linux": "setsid steam steam://rungameid/5589040",
+        "macOS": "open steam://rungameid/5589040"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "alura-quest",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=439900"
+}
