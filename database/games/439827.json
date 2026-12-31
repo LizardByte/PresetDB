@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 439827,
+  "name": "Rock Off!",
+  "source_url": "https://www.igdb.com/games/rock-off",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe3nh.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Rock Off!",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5695650",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5695650",
+        "Linux": "setsid steam steam://rungameid/5695650",
+        "macOS": "open steam://rungameid/5695650"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "rock-off",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=439827"
+}
