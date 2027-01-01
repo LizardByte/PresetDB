@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 440049,
+  "name": "SheepJump!",
+  "source_url": "https://www.igdb.com/games/sheepjump",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe3y1.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "SheepJump!",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5843560",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5843560",
+        "Linux": "setsid steam steam://rungameid/5843560",
+        "macOS": "open steam://rungameid/5843560"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "sheepjump",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=440049"
+}
