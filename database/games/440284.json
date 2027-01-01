@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 440284,
+  "name": "Latchkey Heroes",
+  "source_url": "https://www.igdb.com/games/latchkey-heroes",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe471.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Latchkey Heroes",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5676470",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5676470",
+        "Linux": "setsid steam steam://rungameid/5676470",
+        "macOS": "open steam://rungameid/5676470"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "latchkey-heroes",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=440284"
+}
