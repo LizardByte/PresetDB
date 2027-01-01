@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 440191,
+  "name": "Hotel Keeper",
+  "source_url": "https://www.igdb.com/games/hotel-keeper--1",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe44a.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Hotel Keeper",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5916500",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5916500",
+        "Linux": "setsid steam steam://rungameid/5916500",
+        "macOS": "open steam://rungameid/5916500"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "hotel-keeper--1",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=440191"
+}
