@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 440293,
+  "name": "Kilo",
+  "source_url": "https://www.igdb.com/games/kilo",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe47l.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Kilo",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5910130",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5910130",
+        "Linux": "setsid steam steam://rungameid/5910130",
+        "macOS": "open steam://rungameid/5910130"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "kilo",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=440293"
+}
