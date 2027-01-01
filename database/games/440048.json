@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 440048,
+  "name": "Furry Magic",
+  "source_url": "https://www.igdb.com/games/furry-magic",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe3xx.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Furry Magic",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5685690",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5685690",
+        "Linux": "setsid steam steam://rungameid/5685690",
+        "macOS": "open steam://rungameid/5685690"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "furry-magic",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=440048"
+}
