@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 440205,
+  "name": "Mutiny Below",
+  "source_url": "https://www.igdb.com/games/mutiny-below",
+  "image_url": null,
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Mutiny Below",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5638140",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5638140",
+        "Linux": "setsid steam steam://rungameid/5638140",
+        "macOS": "open steam://rungameid/5638140"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "mutiny-below",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=440205"
+}
