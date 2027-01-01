@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 440037,
+  "name": "Fleshmaze",
+  "source_url": "https://www.igdb.com/games/fleshmaze",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe3xn.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Fleshmaze",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5892290",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5892290",
+        "Linux": "setsid steam steam://rungameid/5892290",
+        "macOS": "open steam://rungameid/5892290"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "fleshmaze",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=440037"
+}
