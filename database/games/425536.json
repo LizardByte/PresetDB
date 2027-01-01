@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 425536,
+  "name": "Watch and Whisper",
+  "source_url": "https://www.igdb.com/games/watch-and-whisper",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe43o.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Watch and Whisper",
+      "os": null,
+      "method": "steam",
+      "launch_id": "4592050",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/4592050",
+        "Linux": "setsid steam steam://rungameid/4592050",
+        "macOS": "open steam://rungameid/4592050"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "watch-and-whisper",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=425536"
+}
