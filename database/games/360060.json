@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 360060,
+  "name": "Beaver Creek",
+  "source_url": "https://www.igdb.com/games/beaver-creek",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe47z.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Beaver Creek",
+      "os": null,
+      "method": "steam",
+      "launch_id": "3759000",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/3759000",
+        "Linux": "setsid steam steam://rungameid/3759000",
+        "macOS": "open steam://rungameid/3759000"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "beaver-creek",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=360060"
+}
