@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 440552,
+  "name": "TideBox",
+  "source_url": "https://www.igdb.com/games/tidebox",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe4fp.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "TideBox",
+      "os": null,
+      "method": "steam",
+      "launch_id": "5183070",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/5183070",
+        "Linux": "setsid steam steam://rungameid/5183070",
+        "macOS": "open steam://rungameid/5183070"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "tidebox",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=440552"
+}
