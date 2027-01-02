@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "kind": "game",
+  "id": 794,
+  "name": "Wing Commander: Privateer",
+  "source_url": "https://www.igdb.com/games/wing-commander-privateer",
+  "image_url": "https://images.igdb.com/igdb/image/upload/t_thumb/coe4jt.jpg",
+  "presets": [
+    {
+      "id": "steam",
+      "name": "Wing Commander: Privateer",
+      "os": null,
+      "method": "steam",
+      "launch_id": "2008760",
+      "commands_by_os": {
+        "Windows": "steam://rungameid/2008760",
+        "Linux": "setsid steam steam://rungameid/2008760",
+        "macOS": "open steam://rungameid/2008760"
+      },
+      "notes": null,
+      "source": "gamedb"
+    }
+  ],
+  "igdb_slug": "wing-commander-privateer",
+  "game_db_url": "https://app.lizardbyte.dev/GameDB/browse/games/?id=794"
+}
